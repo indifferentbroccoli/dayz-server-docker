@@ -16,7 +16,7 @@ Eat lag for breakfast
 
 ## DayZ Dedicated Server Docker
 
-A Docker container for running a DayZ dedicated server. Server files are downloaded with [steamcmd](https://developer.valvesoftware.com/wiki/SteamCMD). Downloading server files and mods requires a steam login that owns DayZ.
+A Docker container for running a DayZ dedicated server. Server files are downloaded with [steamcmd](https://developer.valvesoftware.com/wiki/SteamCMD). Downloading server files and mods requires a steam account that owns DayZ.
 
 ## Server Requirements
 
