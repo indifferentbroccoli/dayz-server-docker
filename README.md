@@ -155,7 +155,7 @@ Forward the following ports to your server:
 
 * `2302/udp` - Game port
 * `27016/udp` - Query port
-* `2306/udp` - BattlEye Rcon
+* `2306/udp` - Optional: BattlEye Rcon
 
 ## Support
 
