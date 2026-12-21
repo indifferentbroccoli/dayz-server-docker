@@ -1,0 +1,15 @@
+---
+services:
+  dayz:
+    image: dayz-test
+    restart: unless-stopped
+    container_name: dayz
+    stop_grace_period: 30s
+    ports:
+      - 2302:2302/udp
+      - 27016:27016/udp
+      - 2306:2306/udp
+    env_file:
+      - .env.example
+    volumes:
+      - ./data:/dayz
