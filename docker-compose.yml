@@ -1,7 +1,7 @@
 ---
 services:
   dayz:
-    image: dayz-test
+    image: indifferentbroccoli/dayz-server-docker
     restart: unless-stopped
     container_name: dayz
     stop_grace_period: 30s
